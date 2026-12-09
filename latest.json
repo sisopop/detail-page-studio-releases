@@ -1,9 +1,9 @@
 {
-  "version": "1.0.1",
-  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.0.1/app-1.0.1.zip",
-  "sha256": "e62f2fa06b0847ade655fb070aadb190f5524c8b4d3992edc6231b0ded985fad",
+  "version": "1.0.2",
+  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.0.2/app-1.0.2.zip",
+  "sha256": "a0a88d23c59be44550ba973b12eaf1e3ba97eb61307245a9b3f0dab7cd522abc",
   "minVersion": "",
-  "notes": "이름 변경: 파파's 상세페이지 스튜디오\n매뉴얼 메뉴 추가, 회사 정보 표시",
+  "notes": "업데이트 확인 속도 개선",
   "date": "2026-12-09",
-  "sig": "LWJLesB7t_TC8NnaEFggH-E969FyjJfIKiztc4aH9FU4OayYqUSItq1nuGANdcGAmab2mmX3PzAgXzXbwmV-DA"
+  "sig": "Uj5_a7UNmvTSByTJw5QtYBdtENN-gP5pV61WjuJVMvBQa2LQGyQx2VVVkwITFrd_Jt9e4czKtaUx0POjwR0QBA"
 }
