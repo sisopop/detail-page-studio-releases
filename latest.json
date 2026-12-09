@@ -1,9 +1,9 @@
 {
-  "version": "1.0.9",
-  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.0.9/app-1.0.9.zip",
-  "sha256": "6d80eee209ec4824d38c8f0728d3e854b44aaf68ba36a4e15746c46fd79fda0e",
+  "version": "1.0.10",
+  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.0.10/app-1.0.10.zip",
+  "sha256": "edbe88b85ae9399d58e651b8850ce5bb38774005cd83ebb71f242e9af297d678",
   "minVersion": "",
-  "notes": "설치가 항상 C:\\PapaStudio 에 되고 바탕화면 바로가기가 생겨요",
+  "notes": "링크만 넣고 만들기 개선: 막힌 링크 안내, 상품명 반영, 백지 대신 필요한 재료 안내, 주소만 넣고 만들기 가능",
   "date": "2026-12-09",
-  "sig": "6MmO4Bo_0GNe9llvYowZS8zkRo67sPAQV_OxFstavXXJI8HVMYcyY4NFTZy_pTjDBlgmgxhcrD1e0TCXdSqFBQ"
+  "sig": "mfX-QyRlsiWRpqMbbiVrEYibavlBOOBM6Mo2eS-NLLQINEAM7wAXnV8Sz5HW3Nan7fEmLpBoHA9J_Htc3uvjBw"
 }
