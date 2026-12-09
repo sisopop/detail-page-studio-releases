@@ -1,9 +1,9 @@
 {
-  "version": "1.0.4",
-  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.0.4/app-1.0.4.zip",
-  "sha256": "d1de3c63b9f6348eea32d1b43aaabc06c7eb3be53f5f6395b4626ddde60b9efb",
+  "version": "1.0.5",
+  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.0.5/app-1.0.5.zip",
+  "sha256": "20044526b04e484ffec2698cbde301204b83de72de8b600440d9eb4f123e9dd0",
   "minVersion": "",
-  "notes": "쿠팡 링크 가져오기 지원 (상세 이미지·대표 사진 수집, 다른 판매자 광고 글 제외)",
+  "notes": "상품 종류별 구성(생활용품·패션·뷰티·전자 등), 새 섹션 10종, 디자인·색 바꾸기, 문구 품질 개선",
   "date": "2026-12-09",
-  "sig": "Bskn3w6hZxBOdsFNSaTQqI3SAwBpcODBpw0lgL4uFTwOW8feQ6KygwkQhAylBXkESx8LuYnixOh_KpjutLr_Dw"
+  "sig": "n1kvAhPXFflhz3hT89I-7xHmTYrkyD4fy_7_9rBHoWI8HBJJtXTOdaeiNjRgnVl9SY8-eBlM-5gYQvlxx_d5BQ"
 }
