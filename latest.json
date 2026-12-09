@@ -1,9 +1,9 @@
 {
-  "version": "1.0.6",
-  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.0.6/app-1.0.6.zip",
-  "sha256": "9e1b849879ebdad3a758615b1f204766ac0b432a2c33a7a3649831730caa2336",
+  "version": "1.0.7",
+  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.0.7/app-1.0.7.zip",
+  "sha256": "d9d579dbd3d6720298d03bfe2e13f2288d0a0dbd75bcf218e0da63ae5fd25eb0",
   "minVersion": "",
-  "notes": "새 버전 확인을 더 자주(30분마다·창을 다시 볼 때) 하도록 개선",
+  "notes": "업데이트 안정화: 업데이트가 끝나지 않으면 자동으로 이전 버전으로 되돌려요. 복구 파일 추가",
   "date": "2026-12-09",
-  "sig": "aRJWpYoqxiGpRt_5yHLiDm-2eRcUwicJfu19V8cLittPISeyNAEP_eKpNxMoJpg0T3xuZdGnb3XHQK5-pba0Aw"
+  "sig": "HaNqagfW980kgKsOs8DA7Drj6R4OOYByELdlHg1Y9NKQOUJWiTLKFW17IolmKkX_4yH2u8o3iROcov8NPa5nAA"
 }
