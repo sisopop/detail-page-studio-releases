@@ -1,9 +1,9 @@
 {
-  "version": "1.0.5",
-  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.0.5/app-1.0.5.zip",
-  "sha256": "20044526b04e484ffec2698cbde301204b83de72de8b600440d9eb4f123e9dd0",
+  "version": "1.0.6",
+  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.0.6/app-1.0.6.zip",
+  "sha256": "9e1b849879ebdad3a758615b1f204766ac0b432a2c33a7a3649831730caa2336",
   "minVersion": "",
-  "notes": "상품 종류별 구성(생활용품·패션·뷰티·전자 등), 새 섹션 10종, 디자인·색 바꾸기, 문구 품질 개선",
+  "notes": "새 버전 확인을 더 자주(30분마다·창을 다시 볼 때) 하도록 개선",
   "date": "2026-12-09",
-  "sig": "n1kvAhPXFflhz3hT89I-7xHmTYrkyD4fy_7_9rBHoWI8HBJJtXTOdaeiNjRgnVl9SY8-eBlM-5gYQvlxx_d5BQ"
+  "sig": "aRJWpYoqxiGpRt_5yHLiDm-2eRcUwicJfu19V8cLittPISeyNAEP_eKpNxMoJpg0T3xuZdGnb3XHQK5-pba0Aw"
 }
