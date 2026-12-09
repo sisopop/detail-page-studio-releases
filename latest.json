@@ -1,9 +1,9 @@
 {
-  "version": "1.0.8",
-  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.0.8/app-1.0.8.zip",
-  "sha256": "8c8c477febcaa9f398d218912cad30106035aba9b6fcd149a6028398a842b027",
+  "version": "1.0.9",
+  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.0.9/app-1.0.9.zip",
+  "sha256": "6d80eee209ec4824d38c8f0728d3e854b44aaf68ba36a4e15746c46fd79fda0e",
   "minVersion": "",
-  "notes": "구글 드라이브·OneDrive 폴더 안에 설치된 경우 C:\\PapaStudio 로 옮겨 주는 기능",
+  "notes": "설치가 항상 C:\\PapaStudio 에 되고 바탕화면 바로가기가 생겨요",
   "date": "2026-12-09",
-  "sig": "Zzxl5QDUfiXH22CUmnjrlEwf2k1LrVPGnYP8IF6mPhfBpfRUUwSeirg_x8P9xPHCl2gUo6f0DDRUpHomcAM_Dw"
+  "sig": "6MmO4Bo_0GNe9llvYowZS8zkRo67sPAQV_OxFstavXXJI8HVMYcyY4NFTZy_pTjDBlgmgxhcrD1e0TCXdSqFBQ"
 }
