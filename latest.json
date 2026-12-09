@@ -1,9 +1,9 @@
 {
-  "version": "1.0.7",
-  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.0.7/app-1.0.7.zip",
-  "sha256": "d9d579dbd3d6720298d03bfe2e13f2288d0a0dbd75bcf218e0da63ae5fd25eb0",
+  "version": "1.0.8",
+  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.0.8/app-1.0.8.zip",
+  "sha256": "8c8c477febcaa9f398d218912cad30106035aba9b6fcd149a6028398a842b027",
   "minVersion": "",
-  "notes": "업데이트 안정화: 업데이트가 끝나지 않으면 자동으로 이전 버전으로 되돌려요. 복구 파일 추가",
+  "notes": "구글 드라이브·OneDrive 폴더 안에 설치된 경우 C:\\PapaStudio 로 옮겨 주는 기능",
   "date": "2026-12-09",
-  "sig": "HaNqagfW980kgKsOs8DA7Drj6R4OOYByELdlHg1Y9NKQOUJWiTLKFW17IolmKkX_4yH2u8o3iROcov8NPa5nAA"
+  "sig": "Zzxl5QDUfiXH22CUmnjrlEwf2k1LrVPGnYP8IF6mPhfBpfRUUwSeirg_x8P9xPHCl2gUo6f0DDRUpHomcAM_Dw"
 }
