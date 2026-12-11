@@ -1,9 +1,9 @@
 {
-  "version": "1.0.13",
-  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.0.13/app-1.0.13.zip",
-  "sha256": "fbfed29bc52e1982428b4080b831889ab07573e85bab3e81af5cf4ab14c32b07",
+  "version": "1.1.0",
+  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.1.0/app-1.1.0.zip",
+  "sha256": "6de80fe6e4242d81486f64a38a296a24ff7a361de9c0c15c49428129b59afa60",
   "minVersion": "",
-  "notes": "링크 종류에 '공급사·제조사·도매처 자료(사용 허락)' 추가: 원본 사진과 문구를 그대로 살려 다시 디자인해요",
-  "date": "2026-12-10",
-  "sig": "5NpcmtrwGkd0TlrSRc8e0GILogiE8TaJSbQavIUoXEJbpDnuVFZKVMPjY4Xnptx0IFkTe2Do2MjpyGyLIRypCw"
+  "notes": "대표이미지 만들기(흰 배경·연출), AI 사진 상품 모양 일관성 개선",
+  "date": "2026-12-11",
+  "sig": "NLPd7BXtCv-jTlDKueYKR4FgnU-ygErTO0Q8_Ho-VH5M56ZNovOUTaon8C7eUDUe4-N-7vNdP9nJLH7XKWw2Dw"
 }
