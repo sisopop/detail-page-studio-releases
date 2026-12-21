@@ -1,9 +1,9 @@
 {
-  "version": "1.2.1",
-  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.2.1/app-1.2.1.zip",
-  "sha256": "aa63fb046f033bbefd4926282c0facd65d974388adf9266d7c603a4a481a172d",
+  "version": "1.2.2",
+  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.2.2/app-1.2.2.zip",
+  "sha256": "9196067683771ec5fe700f078eb03222ee5399fd4612e20648ac90c2405fc00c",
   "minVersion": "",
-  "notes": "일부 윈도우 PC에서 프로그램이 켜지지 않던 문제(포트 4747 사용 불가) 수정 — 막히면 다른 포트로 자동으로 열어요",
+  "notes": "글씨 크기를 고를 수 있어요(보통·크게·아주 크게). AI 수정 요청에 '글씨 크게 해줘'라고 써도 바로 바뀌어요(비용 없음)",
   "date": "2026-12-21",
-  "sig": "uPMzj56IaNTLEJg_CQQMg6DXe9sfadZNZVTcZREx92t_KoUVF5lnAVHF1Qge7obJWNYK61-uiI-5VEbS_QbsCQ"
+  "sig": "ACWEFQI73JgopemUk-EMr9VguovqQJree4fDwBkm3qn4Sgqh9zbCGvE301NrCd8W-Y3GWJ7kf439gIkZJvlOBw"
 }
