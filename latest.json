@@ -1,9 +1,9 @@
 {
-  "version": "1.2.4",
-  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.2.4/app-1.2.4.zip",
-  "sha256": "007504956a49cbd3d8741a2621799529a6b033069013700ce431fcdc3202cb04",
+  "version": "1.3.0",
+  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.3.0/app-1.3.0.zip",
+  "sha256": "566c0f2d535bf45007826f503981d639e4e91e914d50de20f3a96671b9e87ebf",
   "minVersion": "",
-  "notes": "리디자인에 '추가 사진' 칸이 생겼어요 — 상세페이지에 없는 실사(밭·수확·포장 등)를 넣으면 AI 사진보다 먼저 써요. 링크는 '내 상품 페이지'가 기본이에요",
+  "notes": "개선 자료 보내기 추가(동의한 경우만): 어떤 구성·문구로 만들었는지와 오류 기록을 보내 프로그램 개선에 써요. 사진·API 키·연락처는 보내지 않아요. 설정에서 언제든 끌 수 있어요",
   "date": "2026-12-21",
-  "sig": "7FvttmlNhaQ7MJZ3zl6pOewbtRg20596OyfKd7XXcIuUG9qRRl_hIc_iKRnEAvnwqz9sZw-QKEBefCzakx2oAA"
+  "sig": "KjUfgUOVS0I2ANM071vNzoCSzsZtsNWQL0UWLlWVc_iyQe3ASfs6Jrw8PBtPs-Yz2966QmGOXQT6cvtr9ZINDA"
 }
