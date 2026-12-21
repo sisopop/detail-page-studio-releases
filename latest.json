@@ -1,9 +1,9 @@
 {
-  "version": "1.2.2",
-  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.2.2/app-1.2.2.zip",
-  "sha256": "9196067683771ec5fe700f078eb03222ee5399fd4612e20648ac90c2405fc00c",
+  "version": "1.2.3",
+  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.2.3/app-1.2.3.zip",
+  "sha256": "8f71bae52af373ad46ecdc945fcd701bf462ae3cf8cc28c4fc344f0cb14bc9bc",
   "minVersion": "",
-  "notes": "글씨 크기를 고를 수 있어요(보통·크게·아주 크게). AI 수정 요청에 '글씨 크게 해줘'라고 써도 바로 바뀌어요(비용 없음)",
+  "notes": "다른 상품을 열 때 이전 상품의 '가져온 링크' 문구가 남던 문제와 링크 주소 칸이 좁아지던 문제를 고쳤어요",
   "date": "2026-12-21",
-  "sig": "ACWEFQI73JgopemUk-EMr9VguovqQJree4fDwBkm3qn4Sgqh9zbCGvE301NrCd8W-Y3GWJ7kf439gIkZJvlOBw"
+  "sig": "cxA_Pw3fYxJDlHLAv5v6ZqXGgjSzjSjj4oYHfX-NLnSZT2tgVUZcPU9BDHFXw8AbZTMWSSyn_10ane_5-EjWCg"
 }
