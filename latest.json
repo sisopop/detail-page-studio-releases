@@ -1,9 +1,9 @@
 {
-  "version": "1.2.0",
-  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.2.0/app-1.2.0.zip",
-  "sha256": "7ca73b6542ea5d41882cb46a5d2ea4978f8da94f043a81bff6ee970dc81ebc54",
+  "version": "1.2.1",
+  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.2.1/app-1.2.1.zip",
+  "sha256": "aa63fb046f033bbefd4926282c0facd65d974388adf9266d7c603a4a481a172d",
   "minVersion": "",
-  "notes": "긴 상세페이지 끝부분이 깨지던 문제 수정, 옵션 고르기·연휴 출고 안내 섹션 추가, 새 디자인 '산지·수확'과 사진 가득 첫 화면, 글씨를 키워 휴대폰에서 읽기 편하게",
+  "notes": "일부 윈도우 PC에서 프로그램이 켜지지 않던 문제(포트 4747 사용 불가) 수정 — 막히면 다른 포트로 자동으로 열어요",
   "date": "2026-12-21",
-  "sig": "FiYaweftYIgztsvXnLPoaOYU7hx64UEmh2QlLltmvtDCsGkeGvc2qYWsUBl3GGT7iDktK4NIPtYxr8LptnE0AA"
+  "sig": "uPMzj56IaNTLEJg_CQQMg6DXe9sfadZNZVTcZREx92t_KoUVF5lnAVHF1Qge7obJWNYK61-uiI-5VEbS_QbsCQ"
 }
