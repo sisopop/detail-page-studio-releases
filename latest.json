@@ -1,9 +1,9 @@
 {
-  "version": "1.2.3",
-  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.2.3/app-1.2.3.zip",
-  "sha256": "8f71bae52af373ad46ecdc945fcd701bf462ae3cf8cc28c4fc344f0cb14bc9bc",
+  "version": "1.2.4",
+  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.2.4/app-1.2.4.zip",
+  "sha256": "007504956a49cbd3d8741a2621799529a6b033069013700ce431fcdc3202cb04",
   "minVersion": "",
-  "notes": "다른 상품을 열 때 이전 상품의 '가져온 링크' 문구가 남던 문제와 링크 주소 칸이 좁아지던 문제를 고쳤어요",
+  "notes": "리디자인에 '추가 사진' 칸이 생겼어요 — 상세페이지에 없는 실사(밭·수확·포장 등)를 넣으면 AI 사진보다 먼저 써요. 링크는 '내 상품 페이지'가 기본이에요",
   "date": "2026-12-21",
-  "sig": "cxA_Pw3fYxJDlHLAv5v6ZqXGgjSzjSjj4oYHfX-NLnSZT2tgVUZcPU9BDHFXw8AbZTMWSSyn_10ane_5-EjWCg"
+  "sig": "7FvttmlNhaQ7MJZ3zl6pOewbtRg20596OyfKd7XXcIuUG9qRRl_hIc_iKRnEAvnwqz9sZw-QKEBefCzakx2oAA"
 }
