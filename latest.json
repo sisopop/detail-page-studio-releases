@@ -1,9 +1,9 @@
 {
-  "version": "1.10.1",
-  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.10.1/app-1.10.1.zip",
-  "sha256": "18859a661226c1a88756013cd757244dc04bbf90312ae55f360a4f5c0bd055a8",
+  "version": "1.11.0",
+  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.11.0/app-1.11.0.zip",
+  "sha256": "f0e9a476f0816fbdf7d6a0f9825b320ad7fce7901770c6e75aa73c014834c201",
   "minVersion": "",
-  "notes": "기획 방향 질문을 쇼핑몰 상세페이지에 맞게 바꿨어요: 주요 고객, 강조할 장점, 비슷한 상품과 다른 점, 쓰는 때와 방법, 구매 전 궁금한 점, 꼭 넣거나 뺄 내용. 적은 내용이 어느 카드에 쓰이는지도 보여요. 이미 적어 둔 답은 그대로 남아요.",
+  "notes": "① 말투 카드: 고르면 예시가 보이고, 내 말투를 직접 입력해 이름을 붙여 저장·고치기·지우기를 할 수 있어요. 이 상품으로 예시도 미리 볼 수 있어요. ② 시리즈 템플릿: 이름 카드를 누르면 들어 있는 카드가 보이고 바로 적용할 수 있어요. 저장 안내도 알기 쉽게 바꿨어요.",
   "date": "2026-12-22",
-  "sig": "m84V9hYJ22mWx9J7m5X3uBkmEV_F8nDraIgDJEb2MFVCJ3iORzudy06VrVHnOkqP72l-lFFxf5iD8gTTzqZCAQ"
+  "sig": "CQrRC-XqeXvtObH6evnGJ9mnrT8pLDOrdP8j_MA9xodX_xns-g0PZlQF2spNAVTFFAF3y9q7uxrmR7XXqI91DQ"
 }
