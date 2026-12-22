@@ -1,9 +1,9 @@
 {
-  "version": "1.7.0",
-  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.7.0/app-1.7.0.zip",
-  "sha256": "030f921fa598f7626ee1a5fcfcce60487f0dab7d86634960cb97eae0e187f164",
+  "version": "1.8.0",
+  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.8.0/app-1.8.0.zip",
+  "sha256": "46332768062a2f984e0b3d083e8989c4823138dd3cf3604a51def9ab35bedc4e",
   "minVersion": "",
-  "notes": "문의 · 버그 신고: 화면을 캡처해 가릴 곳을 칠하고 바로 보내기, 답변을 프로그램 안에서 확인",
+  "notes": "첫 화면에 내 상세페이지 갤러리, 로고·홈 단추로 바로 돌아오기, 모든 카드의 제목·설명을 끌어서 옮기기",
   "date": "2026-12-22",
-  "sig": "e0JHlP61k11sWzDk1g2NlRLq5vGUJmzSyisFLqwl1Kb5lrWjWGFve4wVyikl-Dl4amtIkoLLS4Wsej1kRQoSBg"
+  "sig": "_853JQ7nXOUQvXwhaMndWvEdYY-WqS43LA5khDpt1D2lNRPdvUPmEa_FfAiqDnf0kmnjGk80spInu4DBilm0CA"
 }
