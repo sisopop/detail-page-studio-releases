@@ -1,9 +1,9 @@
 {
-  "version": "1.4.0",
-  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.4.0/app-1.4.0.zip",
-  "sha256": "09956fb63185ee768040d01d12cf0cbf8b9829b10b2ec41aa4634fdb5dd79d1e",
+  "version": "1.5.0",
+  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.5.0/app-1.5.0.zip",
+  "sha256": "f17d18d079475e9e9f5f2d9564521d1f6db696fa5bbaa466d50654fcfe0c0253",
   "minVersion": "",
-  "notes": "카드 편집기: 완성될 모습을 보면서 글자·사진을 눌러 바로 고쳐요. 카드 추가·복제·숨기기·순서 바꾸기, 글꼴·크기·정렬·색·배경 사진, 되돌리기",
+  "notes": "디자인 양식 8가지와 내 양식 저장(다른 상품에도 똑같이 입히기), 카드마다 배치 그림을 보고 고르기, 제목 글꼴 따로 바꾸기",
   "date": "2026-12-22",
-  "sig": "-jbMX6e0E8m7C2-wG6eaYFd7yl3sctzA3n6YIhzAQgQE8EuJgnWUTIj3zYXKvCyolgAA_wZmCj7zqDCWNUJKBg"
+  "sig": "dGPh3IAvRVXD_wicDJFQYf9Nz34WR516O_qGgqsvT-reQ6gBc0TsNtIpdW5b1GZkcQZFiVx7AKF5y0nKAP9nDg"
 }
