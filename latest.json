@@ -1,9 +1,9 @@
 {
-  "version": "1.9.1",
-  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.9.1/app-1.9.1.zip",
-  "sha256": "afc44141a974607f4174cac44350d714a2b2af40aa171675bfcce3159ec59f58",
+  "version": "1.10.0",
+  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.10.0/app-1.10.0.zip",
+  "sha256": "b4e94867b5471d0068bf74e611a3484e9711ac48b30955984f432b317ca95150",
   "minVersion": "",
-  "notes": "작업 종류 이름을 '새로 만들기'에서 '생성'으로 바꿨어요. 기획만 나온 상품에는 목록에 완료 표시(✔)가 붙지 않아요.",
+  "notes": "① 색 조합 고르기: 추천 12가지, 내 색 조합 저장, 최근 쓴 색. 디자인을 바꾸면 색도 같이 바뀌어요. ② 시리즈 템플릿: 카드 구성을 저장해 다음 상품도 같은 구성으로 만들어요. ③ 내 카드: 잘 만든 카드를 보관해 다른 상품에 넣어요. ④ 사진 바꾸기에서 AI 로 사진 만들기 (설명 또는 참고 사진).",
   "date": "2026-12-22",
-  "sig": "kF-Y7ogkK4RhDw5gbcU8AHK4ggscVCAv1XCMrXd7cLA28hv45qU47dSvI3BJirTA3p4Vg79dMaVy-h7TzfK6AA"
+  "sig": "L0Zw6C7jEb_gugLVkhkQkVBacNpJBUfZoi0ud0KUycbAJchpLxPiauy1SDfryj5fRt-oB7zROUKYfD0ZPwzzBw"
 }
