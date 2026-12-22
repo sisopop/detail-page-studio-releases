@@ -1,9 +1,9 @@
 {
-  "version": "1.6.0",
-  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.6.0/app-1.6.0.zip",
-  "sha256": "1e2e0cca329508462effbd80dfa2f6ab8d81fe56b5b966a041e5d822fc642923",
+  "version": "1.7.0",
+  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.7.0/app-1.7.0.zip",
+  "sha256": "030f921fa598f7626ee1a5fcfcce60487f0dab7d86634960cb97eae0e187f164",
   "minVersion": "",
-  "notes": "사진 위 글자를 끌어서 옮기기(글 전체 옮기기·방향키), 카드마다 AI 디자인 시안 3개 받아 고르기, 내 양식 저장 단추가 안 보이던 문제 수정",
+  "notes": "문의 · 버그 신고: 화면을 캡처해 가릴 곳을 칠하고 바로 보내기, 답변을 프로그램 안에서 확인",
   "date": "2026-12-22",
-  "sig": "myjLswSlq3zn8Rcuxp9WMbgy2_m8epKMPnDPLUSF4owRB51nwgkeTTHx0vyMheabu66J3ANRotjUy8rk2Yk1Aw"
+  "sig": "e0JHlP61k11sWzDk1g2NlRLq5vGUJmzSyisFLqwl1Kb5lrWjWGFve4wVyikl-Dl4amtIkoLLS4Wsej1kRQoSBg"
 }
