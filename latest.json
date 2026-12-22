@@ -1,9 +1,9 @@
 {
-  "version": "1.9.0",
-  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.9.0/app-1.9.0.zip",
-  "sha256": "240e554c5c176825336d365526930f463209dbf0b5be40e128b23d5bbe0acd70",
+  "version": "1.9.1",
+  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.9.1/app-1.9.1.zip",
+  "sha256": "afc44141a974607f4174cac44350d714a2b2af40aa171675bfcce3159ec59f58",
   "minVersion": "",
-  "notes": "기획 방향(손님 이야기·말투·이야기 순서·길이)을 적으면 문구가 우리 가게답게 나와요. 기획 먼저 보기: 글과 구성을 먼저 확인하고 고친 뒤 AI 사진을 만들어요. 작업 과정 사진은 AI 로 만들지 않아요",
+  "notes": "작업 종류 이름을 '새로 만들기'에서 '생성'으로 바꿨어요. 기획만 나온 상품에는 목록에 완료 표시(✔)가 붙지 않아요.",
   "date": "2026-12-22",
-  "sig": "CZCkBGHCBKQRPaF4g0adsZXb8lH_szaahdr9HkgAhjRAwO4h83gx-C33vbq0TQBdKfMHe7BdHVtTvmbNf1E-Bg"
+  "sig": "kF-Y7ogkK4RhDw5gbcU8AHK4ggscVCAv1XCMrXd7cLA28hv45qU47dSvI3BJirTA3p4Vg79dMaVy-h7TzfK6AA"
 }
