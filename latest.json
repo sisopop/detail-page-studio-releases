@@ -1,9 +1,9 @@
 {
-  "version": "1.8.0",
-  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.8.0/app-1.8.0.zip",
-  "sha256": "46332768062a2f984e0b3d083e8989c4823138dd3cf3604a51def9ab35bedc4e",
+  "version": "1.9.0",
+  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.9.0/app-1.9.0.zip",
+  "sha256": "240e554c5c176825336d365526930f463209dbf0b5be40e128b23d5bbe0acd70",
   "minVersion": "",
-  "notes": "첫 화면에 내 상세페이지 갤러리, 로고·홈 단추로 바로 돌아오기, 모든 카드의 제목·설명을 끌어서 옮기기",
+  "notes": "기획 방향(손님 이야기·말투·이야기 순서·길이)을 적으면 문구가 우리 가게답게 나와요. 기획 먼저 보기: 글과 구성을 먼저 확인하고 고친 뒤 AI 사진을 만들어요. 작업 과정 사진은 AI 로 만들지 않아요",
   "date": "2026-12-22",
-  "sig": "_853JQ7nXOUQvXwhaMndWvEdYY-WqS43LA5khDpt1D2lNRPdvUPmEa_FfAiqDnf0kmnjGk80spInu4DBilm0CA"
+  "sig": "CZCkBGHCBKQRPaF4g0adsZXb8lH_szaahdr9HkgAhjRAwO4h83gx-C33vbq0TQBdKfMHe7BdHVtTvmbNf1E-Bg"
 }
