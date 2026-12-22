@@ -1,9 +1,9 @@
 {
-  "version": "1.5.0",
-  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.5.0/app-1.5.0.zip",
-  "sha256": "f17d18d079475e9e9f5f2d9564521d1f6db696fa5bbaa466d50654fcfe0c0253",
+  "version": "1.6.0",
+  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.6.0/app-1.6.0.zip",
+  "sha256": "1e2e0cca329508462effbd80dfa2f6ab8d81fe56b5b966a041e5d822fc642923",
   "minVersion": "",
-  "notes": "디자인 양식 8가지와 내 양식 저장(다른 상품에도 똑같이 입히기), 카드마다 배치 그림을 보고 고르기, 제목 글꼴 따로 바꾸기",
+  "notes": "사진 위 글자를 끌어서 옮기기(글 전체 옮기기·방향키), 카드마다 AI 디자인 시안 3개 받아 고르기, 내 양식 저장 단추가 안 보이던 문제 수정",
   "date": "2026-12-22",
-  "sig": "dGPh3IAvRVXD_wicDJFQYf9Nz34WR516O_qGgqsvT-reQ6gBc0TsNtIpdW5b1GZkcQZFiVx7AKF5y0nKAP9nDg"
+  "sig": "myjLswSlq3zn8Rcuxp9WMbgy2_m8epKMPnDPLUSF4owRB51nwgkeTTHx0vyMheabu66J3ANRotjUy8rk2Yk1Aw"
 }
