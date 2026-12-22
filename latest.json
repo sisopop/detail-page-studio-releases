@@ -1,9 +1,9 @@
 {
-  "version": "1.10.0",
-  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.10.0/app-1.10.0.zip",
-  "sha256": "b4e94867b5471d0068bf74e611a3484e9711ac48b30955984f432b317ca95150",
+  "version": "1.10.1",
+  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.10.1/app-1.10.1.zip",
+  "sha256": "18859a661226c1a88756013cd757244dc04bbf90312ae55f360a4f5c0bd055a8",
   "minVersion": "",
-  "notes": "① 색 조합 고르기: 추천 12가지, 내 색 조합 저장, 최근 쓴 색. 디자인을 바꾸면 색도 같이 바뀌어요. ② 시리즈 템플릿: 카드 구성을 저장해 다음 상품도 같은 구성으로 만들어요. ③ 내 카드: 잘 만든 카드를 보관해 다른 상품에 넣어요. ④ 사진 바꾸기에서 AI 로 사진 만들기 (설명 또는 참고 사진).",
+  "notes": "기획 방향 질문을 쇼핑몰 상세페이지에 맞게 바꿨어요: 주요 고객, 강조할 장점, 비슷한 상품과 다른 점, 쓰는 때와 방법, 구매 전 궁금한 점, 꼭 넣거나 뺄 내용. 적은 내용이 어느 카드에 쓰이는지도 보여요. 이미 적어 둔 답은 그대로 남아요.",
   "date": "2026-12-22",
-  "sig": "L0Zw6C7jEb_gugLVkhkQkVBacNpJBUfZoi0ud0KUycbAJchpLxPiauy1SDfryj5fRt-oB7zROUKYfD0ZPwzzBw"
+  "sig": "m84V9hYJ22mWx9J7m5X3uBkmEV_F8nDraIgDJEb2MFVCJ3iORzudy06VrVHnOkqP72l-lFFxf5iD8gTTzqZCAQ"
 }
