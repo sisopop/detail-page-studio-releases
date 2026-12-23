@@ -1,9 +1,9 @@
 {
-  "version": "1.11.2",
-  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.11.2/app-1.11.2.zip",
-  "sha256": "ec437fdaea38c6d7be7dbac86e5fd6948de150c8116813808dfcd8008a40204d",
+  "version": "1.11.3",
+  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.11.3/app-1.11.3.zip",
+  "sha256": "2f198ef5259dcda79e445d458d2489204817955782f8bd73b6b3d0c14a1967ca",
   "minVersion": "",
-  "notes": "네이버가 로그인·보안 확인을 띄우면 창에서 직접 마친 뒤 이어서 가져와요. 상품 페이지가 아니면 아무것도 저장하지 않아요. 네이버의 접힌 상세정보도 펼쳐서 이미지를 모두 가져와요.",
+  "notes": "넣은 이미지를 누르면 크게 볼 수 있어요. 네이버 상품은 대표이미지가 여러 장이면 모두 원본 크기로 가져와요.",
   "date": "2026-12-23",
-  "sig": "zf1FG2RohmwDjj-MmbOYvcjRDClG9eSmZ5JUyDnfy7Vp8sq2NuoUb8cgzUKMMgi0Fq4D4AjWIRawOl7pJxznDw"
+  "sig": "70Zy-k6kW5uUJmaa4YomHlxRss0TBSew6-3nC7CfO0Fj1MVSj4HzE00Nuy8tDV2p23Gc5w6ODyQVmi4uEifNCw"
 }
