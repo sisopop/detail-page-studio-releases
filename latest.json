@@ -1,9 +1,9 @@
 {
-  "version": "1.11.3",
-  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.11.3/app-1.11.3.zip",
-  "sha256": "2f198ef5259dcda79e445d458d2489204817955782f8bd73b6b3d0c14a1967ca",
+  "version": "1.11.4",
+  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.11.4/app-1.11.4.zip",
+  "sha256": "9fd50e29775c93c76c200ebeaaeaf1fec3fd3f51f85b9cfe51f5829625641ccd",
   "minVersion": "",
-  "notes": "넣은 이미지를 누르면 크게 볼 수 있어요. 네이버 상품은 대표이미지가 여러 장이면 모두 원본 크기로 가져와요.",
-  "date": "2026-12-23",
-  "sig": "70Zy-k6kW5uUJmaa4YomHlxRss0TBSew6-3nC7CfO0Fj1MVSj4HzE00Nuy8tDV2p23Gc5w6ODyQVmi4uEifNCw"
+  "notes": "생성에서 상세페이지가 짧게 나오던 문제를 고쳤어요. 긴 상세 이미지의 글과 사진을 모두 읽고, 내 상품 페이지에 적힌 재질·구성도 함께 써요. 실사가 충분하면 AI 사진 대신 실사를 쓰고, 상품에 인쇄된 무늬는 지우지 않아요.",
+  "date": "2026-12-24",
+  "sig": "WQxZOBkV5tnxZ3Uz2qEpP8jIfelKS61jETslm90ZPx1MT77eO36RshM34MtZ1PBPSzHEswsAqmggppYoA4_1Ag"
 }
