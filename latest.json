@@ -1,9 +1,9 @@
 {
-  "version": "1.11.4",
-  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.11.4/app-1.11.4.zip",
-  "sha256": "9fd50e29775c93c76c200ebeaaeaf1fec3fd3f51f85b9cfe51f5829625641ccd",
+  "version": "1.12.0",
+  "url": "https://github.com/sisopop/detail-page-studio-releases/releases/download/v1.12.0/app-1.12.0.zip",
+  "sha256": "98b54811894bdaa717572f662467aff6f0f8c47b5a9d771e21fd7d214e90c506",
   "minVersion": "",
-  "notes": "생성에서 상세페이지가 짧게 나오던 문제를 고쳤어요. 긴 상세 이미지의 글과 사진을 모두 읽고, 내 상품 페이지에 적힌 재질·구성도 함께 써요. 실사가 충분하면 AI 사진 대신 실사를 쓰고, 상품에 인쇄된 무늬는 지우지 않아요.",
-  "date": "2026-12-24",
-  "sig": "WQxZOBkV5tnxZ3Uz2qEpP8jIfelKS61jETslm90ZPx1MT77eO36RshM34MtZ1PBPSzHEswsAqmggppYoA4_1Ag"
+  "notes": "상품을 삭제하고 30일 안에 되살릴 수 있어요. 만들기를 중지할 수 있어요. 설정에서 구글 드라이브나 다른 폴더를 연결하면 끝난 상품을 자동으로 보관하고, 다른 PC 에서 불러올 수 있어요. 사진 처리 부품이 없으면 스스로 준비해요.",
+  "date": "2026-12-31",
+  "sig": "TxPT-NeMI68Z9B4MV2R6ok-e3LPcxZDXDYlzALriVeqJi5fuojJ4fO_2guDAm3XZzD1K9ZXzUGrmVXWnJQntBg"
 }
